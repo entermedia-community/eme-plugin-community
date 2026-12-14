@@ -1,0 +1,33 @@
+<div id="serviceskeys">
+
+<form id="serviceskeysform" name="serviceskeysform" method="post"
+	class="modal-dialog-form ajaxform autocloseform"
+	data-targetdiv="serviceskeys"
+	data-oemaxlevel="1"
+	data-warning="[[Save these service keys?]]"
+	action="serviceskeysave.html">
+
+	<div class="row mb-3">
+		<label class="col-sm-3 col-form-label" for="llamakeyvalue">[[Llama Key]]</label>
+		<div class="col-sm-9">
+			<input class="form-control mt-2" type="text" id="llamakeyvalue" name="llamakeyvalue"
+				value="$!{llamakeyvalue}" placeholder="[[Key Value]]" />
+		</div>
+	</div>
+
+	<div class="row mb-3">
+		<label class="col-sm-3 col-form-label" for="opencodepasswordvalue">[[Open Code Key]]</label>
+		<div class="col-sm-9">
+			<input class="form-control mt-2" type="text" id="opencodepasswordvalue" name="opencodepasswordvalue"
+				value="$!{opencodepasswordvalue}" placeholder="[[Key Value]]" />
+		</div>
+	</div>
+
+	<div class="ui-widget-actions">
+		<a class="btn btn-sm btn-primary submitform" href="#">[[Save]]</a>
+		<a class="btn btn-sm btn-secondary closedialog" href="#">[[Cancel]]</a>
+	</div>
+
+</form>
+
+</div>
